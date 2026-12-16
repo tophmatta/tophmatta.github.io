@@ -1,29 +1,342 @@
----
-layout: landing
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Toph Matta | Senior Android Engineer</title>
+  <meta name="description" content="Toph Matta is a senior Android engineer (Kotlin, Jetpack Compose, Swift) who builds mobile apps that keep working out in the field.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Toph Matta | Senior Android Engineer">
+  <meta property="og:description" content="Mobile apps that keep working out in the field. Case studies from a field technician app, drone software and Emergency Translator.">
+  <meta property="og:image" content="https://tophmatta.github.io/assets/og-image.png">
+  <meta property="og:url" content="https://tophmatta.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://tophmatta.github.io/assets/og-image.png">
+  <meta name="theme-color" content="#0b0d10">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#work">Skip to content</a>
 
-				<!-- Banner -->
-					<section id="banner">
-						<div class="inner">
-							<h2>{{ site.title }}</h2>
-							<p>{{ site.description | markdownify }}</p>
-							<ul class="actions">
-								<li><a href="mailto:cmatta88@gmail.com" class="button special">Contact</a></li>
-							</ul>
-						</div>
-						<a href="#one" class="more scrolly"></a>
-					</section>
+  <header class="nav">
+    <div class="wrap">
+      <a class="name" href="#top">Toph Matta</a>
+      <nav aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#earlier">Earlier</a></li>
+          <li><a class="ln" href="https://www.linkedin.com/in/tophmatta/" rel="noopener">LinkedIn &#8599;</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-				<!-- One -->
-					<section id="one" class="wrapper style1">
-						<div class="inner">
-							<header class="major">
-								<h2>About</h2>
-								<p>Passionate native iOS & Android Mobile Developer with a knack for innovation, tracing back to my first dive into mobile by jailbreaking the first-gen iPhone which has had me hooked on Apple and mobile ever since. Continuously evolving with modern mobile technologies, I pride myself on writing clean, scalable, and testable code. Whether it's staying updated on the latest iOS advancements, such as SwiftUI, MVVM, or Combine in Xcode, or diving into Kotlin for Android development, including Jetpack Compose, Kotlin Flows, and MVVM in Android Studio, I'm always up for the challenge.</p>
-								<p>Adaptability is my middle name — I thrive on learning new technologies on the fly and adapting to changing project requirements. As a strong communicator, I excel at bridging the gap between technical and non-technical stakeholders, ensuring everyone is on the same page. With a proven track record of leading and taking charge of the end-to-end development process, from concept to launch, I'm ready to tackle any project head-on.</p>
-							</header>
-							<ul class="actions">
-								<li><a href="Toph Matta_Resume_Web.pdf" class="button special">Resume</a></li>
-							</ul>
-						</div>
-					</section>
+  <main>
+    <section class="hero" id="top">
+      <div class="wrap">
+        <h1>Toph Matta</h1>
+        <p class="role">Senior Android Engineer &middot; Kotlin, Jetpack Compose, Swift</p>
+        <p class="pitch">I build mobile apps that keep working out in the field, where the signal drops and the app has to talk to real hardware.</p>
+        <a class="btn" href="https://www.linkedin.com/in/tophmatta/" rel="noopener">Say hi on LinkedIn &#8599;</a>
+
+        <div class="stats" role="list">
+          <div class="stat" role="listitem"><b>~5 &rarr; ~1 min</b><span>to connect a technician's phone to a field device</span></div>
+          <div class="stat" role="listitem"><b>99.7%</b><span>crash-free sessions on a field technician app (I contributed to it)</span></div>
+          <div class="stat" role="listitem"><b>95%</b><span>of Emergency Translator's code shared between Android and iOS</span></div>
+          <div class="stat" role="listitem"><b>7+ yrs</b><span>building native mobile apps</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Translator -->
+    <section class="block" id="work" aria-labelledby="t-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Co-founder project</div>
+          <h2 id="t-h">Emergency Translator</h2>
+          <p class="meta">DeepStack Digital &middot; Co-founder and product engineer &middot; Dec 2026 to present</p>
+        </div>
+        <p class="lede">A phrase translator for the moment you need to talk to someone, have no signal and share no language. It is built for travelers and medical staff. The phrases are verified and ship inside the app, so nothing waits on a network.</p>
+
+        <div class="phones">
+          <figure class="phone">
+            <div class="frame"><img src="assets/translator/home-ios.png" width="540" height="1170" loading="lazy" alt="Emergency Translator home screen on iPhone with Health and Travel situation cards and a note that the Spanish pack is on the device."></div>
+            <figcaption>iOS</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="frame"><img src="assets/translator/speak-android.png" width="540" height="1200" loading="lazy" alt="Android screen showing the question 'Tiene alergias?' in large type with its English meaning and a Let them answer button."></div>
+            <figcaption>Android</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="frame"><img src="assets/translator/answer-ios.png" width="540" height="1170" loading="lazy" alt="iPhone screen with a zero to ten pain scale of large tappable numbers, with Spanish labels for the pain extremes."></div>
+            <figcaption>iOS</figcaption>
+          </figure>
+          <figure class="phone">
+            <div class="frame"><img src="assets/translator/dark-android.png" width="540" height="1200" loading="lazy" alt="Android dark mode screen showing the phrase 'Respire hondo' with Replay and Slower buttons."></div>
+            <figcaption>Android, dark mode</figcaption>
+          </figure>
+        </div>
+
+        <div class="two-col">
+          <div>
+            <h3>What I owned</h3>
+            <p class="muted" style="margin-top:12px">Requirements, UX, design, architecture, engineering and QA, from the idea through user testing.</p>
+            <ul class="tags" aria-label="Technology">
+              <li>Kotlin Multiplatform</li>
+              <li>Compose Multiplatform</li>
+              <li>Koin</li>
+              <li>DataStore</li>
+              <li>OpenSpec</li>
+              <li>XCUITest</li>
+              <li>TalkBack</li>
+            </ul>
+          </div>
+          <ul class="facts">
+            <li><strong>Zero signal by design</strong><span>Verified phrase packs are bundled in the app, so network failure and recovery are never in the critical path.</span></li>
+            <li><strong>What I cut on purpose</strong><span>iPad, right-to-left languages and a remote content backend, until users need them.</span></li>
+            <li><strong>One codebase</strong><span>About 95% of the code is shared, including the Compose Multiplatform UI. Audio is native on each platform.</span></li>
+            <li><strong>Conversations that don't get cut off</strong><span>Incoming calls, competing audio and backgrounding are handled on both platforms, behind a shared audio-focus interface with tests in common code.</span></li>
+            <li><strong>Accessible</strong><span>TalkBack support, a color-blind-friendly design, and reduce-motion and system text-size handling.</span></li>
+            <li><strong>Spec first</strong><span>I write the spec in OpenSpec before the AI-written code, then check it with shared unit tests, XCUITest and agent-run end-to-end tests.</span></li>
+            <li><strong>Room to grow</strong><span>A pack format and scripted generation, designed to make adding a language a one-to-two-hour job.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Field technician app -->
+    <section class="block" id="field-app" aria-labelledby="f-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Case studies</div>
+          <h2 id="f-h">Field technician app</h2>
+          <p class="meta">Public-safety technology company &middot; Software Engineer III, Android &middot; Apr 2025 to Dec 2026</p>
+        </div>
+        <p class="lede">The main app technicians use for site surveys, installs and maintenance across 120,000+ field devices. Four pieces of work I'd point to.</p>
+
+        <div class="cards" style="margin-top:40px">
+          <!-- Wi-Fi -->
+          <article class="card">
+            <div class="big">~5 &rarr; ~1 min</div>
+            <h3>One-tap device Wi-Fi</h3>
+            <p>Technicians used to tap retry several times before a device's Wi-Fi was even up, and a connection could take about five minutes because Android throttles repeated network requests. I split cold and warm connections, waited out the device's radio boot, and added an SSID scan step, which the OS doesn't count as a network request. The app now says what it's doing, too.</p>
+            <p class="note">An estimated 250+ technician hours a week saved. Connection times measured from logs.</p>
+            <div class="diagram">
+              <svg viewBox="0 0 360 190" role="img" aria-labelledby="d1t d1d">
+                <title id="d1t">Connection time before and after</title>
+                <desc id="d1d">Before: repeated throttled retries take about five minutes. After: a radio boot wait that is about half the time, then a scan and connect, about one minute in total.</desc>
+                <text class="d-t" x="0" y="16">Before: tap retry, retry, retry (throttled)</text>
+                <g class="d-fill-cool" opacity="0.9">
+                  <rect x="0" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="60" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="120" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="180" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="240" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="300" y="28" width="60" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                </g>
+                <text class="d-s" x="0" y="72">~5 min</text>
+                <text class="d-t" x="0" y="112">After: one tap</text>
+                <rect x="0" y="124" width="36" height="26" rx="4" fill="#7fa6c9"/>
+                <rect x="36" y="124" width="36" height="26" rx="4" fill="#e2552a"/>
+                <text class="d-s" x="84" y="136">radio boot, about half</text>
+                <text class="d-s" x="84" y="152">then scan and connect</text>
+                <text class="d-s" x="0" y="172">~1 min</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- Crash triage -->
+          <article class="card">
+            <div class="big">~20 fix PRs</div>
+            <h3>AI crash triage</h3>
+            <p>A Crashlytics crash became a Jira ticket that sat through sprint ceremonies before anyone looked at it. I proposed an agent that takes the context and puts up a fix. About 20 merged PRs came out of roughly 30 crashes, about 60 engineering hours saved, and it contributed to the 99.7% crash-free rate.</p>
+            <p class="note">The limit: Crashlytics gave only a starting point in the code, not a full stack trace, so some fixes missed.</p>
+            <div class="diagram">
+              <svg viewBox="0 0 360 330" role="img" aria-labelledby="d2t">
+                <title id="d2t">Crash triage flow: Crashlytics, ticket, agent, confidence gate, then a draft PR or a ticket comment</title>
+                <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a525e"/></marker></defs>
+                <rect class="d-box" x="70" y="0" width="220" height="40" rx="8"/><text class="d-t" x="180" y="25" text-anchor="middle">Crashlytics crash</text>
+                <path class="d-line" d="M180 40 V62" marker-end="url(#ar)"/>
+                <rect class="d-box" x="70" y="64" width="220" height="40" rx="8"/><text class="d-t" x="180" y="89" text-anchor="middle">Jira ticket</text>
+                <path class="d-line" d="M180 104 V126" marker-end="url(#ar)"/>
+                <rect class="d-box d-cool" x="70" y="128" width="220" height="40" rx="8"/><text class="d-t" x="180" y="153" text-anchor="middle">Agent drafts a fix (Claude)</text>
+                <path class="d-line" d="M180 168 V190" marker-end="url(#ar)"/>
+                <rect class="d-box d-acc" x="70" y="192" width="220" height="40" rx="8"/><text class="d-t" x="180" y="217" text-anchor="middle">Confidence score</text>
+                <path class="d-line" d="M130 232 V262 M230 232 V262" marker-end="url(#ar)"/>
+                <text class="d-s" x="124" y="252" text-anchor="end">high</text>
+                <text class="d-s" x="236" y="252">low</text>
+                <rect class="d-box d-acc" x="0" y="264" width="170" height="56" rx="8"/><text class="d-t" x="85" y="288" text-anchor="middle">Draft PR</text><text class="d-s" x="85" y="306" text-anchor="middle">an engineer reviews it</text>
+                <rect class="d-box" x="190" y="264" width="170" height="56" rx="8"/><text class="d-t" x="275" y="288" text-anchor="middle">Ticket comment</text><text class="d-s" x="275" y="306" text-anchor="middle">no fix attempted</text>
+              </svg>
+            </div>
+          </article>
+
+          <!-- PTT -->
+          <article class="card">
+            <div class="big">Hold to talk</div>
+            <h3>Push-to-talk for security trailers</h3>
+            <p>Live push-to-talk built on the Twilio Voice SDK, so a person can speak through a trailer's loudspeaker. It has a hold-to-talk gesture and a Compose audio visualizer. A finite state machine manages the connection and talk lifecycle so rapid state changes stay predictable, and Twilio calls run on a dedicated handler thread, off the main thread. Covered by unit tests and Compose UI tests.</p>
+            <div class="diagram">
+              <svg viewBox="0 0 360 290" role="img" aria-labelledby="d3t">
+                <title id="d3t">Push-to-talk layers: Compose UI, ViewModel, Twilio wrapper on a handler thread, with a state machine</title>
+                <rect class="d-box" x="0" y="0" width="210" height="52" rx="8"/><text class="d-t" x="105" y="23" text-anchor="middle">Compose UI</text><text class="d-s" x="105" y="40" text-anchor="middle">hold-to-talk, visualizer</text>
+                <path class="d-line" d="M105 52 V82" marker-end="url(#ar)"/>
+                <rect class="d-box" x="0" y="84" width="210" height="52" rx="8"/><text class="d-t" x="105" y="107" text-anchor="middle">ViewModel</text><text class="d-s" x="105" y="124" text-anchor="middle">coroutines</text>
+                <path class="d-line" d="M105 136 V166" marker-end="url(#ar)"/>
+                <rect class="d-box d-cool" x="0" y="168" width="210" height="64" rx="8"/><text class="d-t" x="105" y="192" text-anchor="middle">Twilio SDK wrapper</text><text class="d-s" x="105" y="210" text-anchor="middle">dedicated handler thread</text><text class="d-s" x="105" y="224" text-anchor="middle">off the main thread</text>
+                <rect class="d-box d-acc d-dash" x="232" y="150" width="128" height="100" rx="8"/><text class="d-t" x="296" y="184" text-anchor="middle">State machine</text><text class="d-s" x="296" y="204" text-anchor="middle">owns connection</text><text class="d-s" x="296" y="220" text-anchor="middle">and talk lifecycle</text>
+                <path class="d-line d-dash" d="M232 200 H214"/>
+              </svg>
+            </div>
+          </article>
+
+          <!-- OTA -->
+          <article class="card">
+            <div class="big">1.5 GB</div>
+            <h3>Firmware updates on site</h3>
+            <p>Technicians can update a device's firmware on site, on demand. The 1.5 GB download runs on WorkManager with HTTP range requests and a Room record, so it survives app kills and Wi-Fi drops. It handles no Wi-Fi, leaving the screen, and a checksum mismatch. Then the app joins the device's Wi-Fi and uploads the firmware to it.</p>
+            <div class="diagram">
+              <svg viewBox="0 0 360 300" role="img" aria-labelledby="d4t">
+                <title id="d4t">Firmware pipeline: download, verify, connect, upload</title>
+                <rect class="d-box d-cool" x="0" y="0" width="360" height="56" rx="8"/><text class="d-t" x="16" y="24">1  Download</text><text class="d-s" x="16" y="43">WorkManager, range requests, Room status</text>
+                <path class="d-line" d="M180 56 V76" marker-end="url(#ar)"/>
+                <rect class="d-box" x="0" y="78" width="360" height="56" rx="8"/><text class="d-t" x="16" y="102">2  Verify</text><text class="d-s" x="16" y="121">checksum, so a bad file never goes to a device</text>
+                <path class="d-line" d="M180 134 V154" marker-end="url(#ar)"/>
+                <rect class="d-box" x="0" y="156" width="360" height="56" rx="8"/><text class="d-t" x="16" y="180">3  Connect</text><text class="d-s" x="16" y="199">join the device's own Wi-Fi</text>
+                <path class="d-line" d="M180 212 V232" marker-end="url(#ar)"/>
+                <rect class="d-box d-acc" x="0" y="234" width="360" height="56" rx="8"/><text class="d-t" x="16" y="258">4  Upload</text><text class="d-s" x="16" y="277">send the firmware to the device</text>
+              </svg>
+            </div>
+          </article>
+        </div>
+
+        <div class="also">
+          <h3>Also on this app</h3>
+          <ul>
+            <li><b>A state convention the team adopted.</b> Sealed UI states in StateFlow so invalid combinations can't exist, and a Channel for one-shot events.</li>
+            <li><b>Cache data management.</b> I owned the project: session-scoped cleanup on logout and app-wide cache invalidation that expires stale data.</li>
+            <li><b>A Claude end-to-end QA skill.</b> It checks inventory-return flows against Salesforce records over MCP. About 2 hours of manual QA saved per run.</li>
+            <li><b>A startup ANR.</b> I moved Firebase Cloud Messaging initialization off the main thread into a coroutine, and the ANR stopped showing in Crashlytics.</li>
+            <li><b>Component reuse.</b> Across roughly 15 to 20 screens, by raising it in design reviews.</li>
+            <li><b>Ride-alongs with technicians.</b> Job-site visits and on-call conversations turned into fixes like the Wi-Fi work above.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- eBee -->
+    <section class="block" id="ebee" aria-labelledby="e-h">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="eyebrow">Drone software</div>
+          <h2 id="e-h">eBee Vision</h2>
+          <p class="meta">AgEagle &middot; Senior Mobile Developer, Android &middot; Mar 2024 to Apr 2025</p>
+        </div>
+        <p class="lede">Native Android features for eBee Vision, a portable drone with thermal imaging and 32X optical zoom, built to operate where GPS is denied. The planning app is offline-first, because the field has no connection to lean on.</p>
+
+        <div class="walk">
+          <div class="media">
+            <video controls preload="none" playsinline poster="assets/ebee/walkthrough-poster.jpg" aria-label="Three-minute narrated walkthrough of the drone flight planner" width="1280" height="864">
+              <source src="assets/ebee/walkthrough.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+
+        <div class="ebee-grid">
+          <figure class="media-fig">
+            <div class="media">
+              <video data-loop muted loop playsinline preload="none" poster="assets/ebee/elevation-terrain-poster.jpg" aria-label="Screen recording: importing an elevation model and viewing the color-coded terrain layer" width="1280" height="800">
+                <source src="assets/ebee/elevation-terrain.mp4" type="video/mp4">
+              </video>
+            </div>
+            <figcaption>Importing an elevation model. Tiles generate with a progress bar and a Cancel button, then the color-coded terrain layer appears. Sped up.</figcaption>
+          </figure>
+          <figure class="media-fig">
+            <div class="media">
+              <video data-loop muted loop playsinline preload="none" poster="assets/ebee/exclusion-zone-poster.jpg" aria-label="Screen recording: drawing a polygon zone on the map and dragging its vertices" width="1280" height="800">
+                <source src="assets/ebee/exclusion-zone.mp4" type="video/mp4">
+              </video>
+            </div>
+            <figcaption>The exclusion zones screen: drawing a polygon on the map and dragging its vertices.</figcaption>
+          </figure>
+        </div>
+
+        <div class="stills">
+          <figure class="media-fig"><div class="media"><img src="assets/ebee/still-home.jpg" width="1280" height="800" loading="lazy" alt="eBee app home screen with Map, Plan, Fly and Gallery tiles."></div><figcaption>Home: Map, Plan, Fly, Gallery.</figcaption></figure>
+          <figure class="media-fig"><div class="media"><img src="assets/ebee/still-rgb-ele.jpg" width="1280" height="800" loading="lazy" alt="Color-coded and shaded terrain layer over a satellite map, with an elevation legend."></div><figcaption>The terrain layer, with its elevation legend.</figcaption></figure>
+          <figure class="media-fig"><div class="media"><img src="assets/ebee/still-tiling.jpg" width="1280" height="800" loading="lazy" alt="Dialog reading 'Creating tiles from image', generating tile 189 of 221, with a Cancel button."></div><figcaption>Tiling, with a way out.</figcaption></figure>
+        </div>
+
+        <div class="two-col">
+          <ul class="facts">
+            <li><strong>Offline-first mission planner</strong><span>Interactive Mapbox flight boundaries, vertex editing, flight-line rotation and overlap calculations, backed by Room.</span></li>
+            <li><strong>Terrain pipeline</strong><span>An imported elevation model becomes zoomable Mapbox layers. Two parallel passes (terrain color coding and shading) are merged. I ported GDAL's layering algorithm from Python to Kotlin and added cooperative coroutine cancellation to the existing tiling engine, so long jobs can be aborted.</span></li>
+          </ul>
+          <ul class="facts">
+            <li><strong>Swift to Kotlin, same output</strong><span>I ported the capture-interval and flight-path algorithm from the iOS app, with exact output parity. It sets both from sensor specs, altitude and overlap.</span></li>
+            <li><strong>Flight surveying for orthomosaics</strong><span>I extended the Parrot drone SDK's Java API with gimbal and camera properties, so the app could send new commands.</span></li>
+            <li><strong>CI builds 40% faster</strong><span>I audited the GitLab CI mobile pipeline and removed redundant build steps.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Earlier -->
+    <section class="block" id="earlier" aria-labelledby="x-h">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="x-h">Earlier</h2><p class="meta">iOS, before the move to Android.</p></div>
+        <div class="rows">
+          <div class="row">
+            <div><h3>Measure</h3><div class="when">iOS Developer, Ground Control app<br>Oct 2020 to Mar 2024</div></div>
+            <ul>
+              <li>Fatal crashes down 95%, after finding delegate retain cycles with Xcode's Memory Graph Debugger.</li>
+              <li>Elevation processing 88% faster, by narrowing the region queried to the area the algorithm needed.</li>
+              <li>Release time cut in half by moving the team to smaller, more frequent releases.</li>
+              <li>A post-flight overlap heat map, from a JavaScript algorithm translated to Swift.</li>
+            </ul>
+          </div>
+          <div class="row">
+            <div><h3>AirMap</h3><div class="when">iOS Developer, Hangar Capture app<br>Jan 2019 to Jun 2020</div></div>
+            <ul>
+              <li>Autonomous drone capture in Swift for cataloging cell towers and work sites as scaled 3D models.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Side projects -->
+    <section class="block" aria-labelledby="s-h">
+      <div class="wrap">
+        <div class="sec-head"><h2 id="s-h">Side projects</h2></div>
+        <div class="side">
+          <article class="card">
+            <h3>ATX Health Grades</h3>
+            <p class="muted">An iOS app on the App Store, built in SwiftUI with MVVM. It looks up Austin restaurant health inspection scores by name or map location.</p>
+          </article>
+          <article class="card">
+            <h3>Air-quality monitor</h3>
+            <p class="muted">A custom ESP32 monitor that tracks CO2, particulates and VOCs. It reports to a self-hosted Home Assistant on a Raspberry Pi and shows readings on an e-ink display in a 3D-printed case.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <h2>Let's talk</h2>
+      <p class="muted">If something here looks like the work you need done, I'd love to hear about it.</p>
+      <a class="btn" href="https://www.linkedin.com/in/tophmatta/" rel="noopener">Message me on LinkedIn &#8599;</a>
+      <p class="small">&copy; 2026 Toph Matta</p>
+    </div>
+  </footer>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
