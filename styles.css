@@ -103,6 +103,10 @@ section.block { padding: 96px 0; border-top: 1px solid var(--line); }
 .media { border-radius: var(--radius); border: 1px solid var(--line); overflow: hidden; background: #000; }
 .media video, .media img { width: 100%; height: auto; aspect-ratio: 8 / 5; object-fit: cover; }
 .media-fig { margin: 0; }
+.media img.photo { aspect-ratio: 4 / 3; }
+.app-demo { width: 100%; max-width: 240px; align-self: center; text-align: center; }
+.app-demo .media { border-radius: 28px; }
+.app-demo .media video { display: block; aspect-ratio: 40 / 87; }
 .media-fig figcaption { color: var(--muted); font-size: 0.92rem; margin-top: 10px; }
 .ebee-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 20px; }
 .walk { margin: 32px 0 0; }
