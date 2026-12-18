@@ -302,7 +302,7 @@
         <div class="two-col">
           <ul class="facts">
             <li><strong>Offline-first mission planner</strong><span>Interactive Mapbox flight boundaries, vertex editing, flight-line rotation and overlap calculations, backed by Room.</span></li>
-            <li><strong>Terrain pipeline</strong><span>An imported elevation model becomes zoomable Mapbox layers. Two parallel passes (terrain color coding and shading) are merged. I ported GDAL's layering algorithm from Python to Kotlin and added cooperative coroutine cancellation to the existing tiling engine, so long jobs can be aborted.</span></li>
+            <li><strong>Terrain pipeline</strong><span>An imported elevation model becomes zoomable Mapbox layers. Two parallel passes (terrain color coding and shading) are merged. I ported the pixel-by-pixel math of GDAL's command-line raster calculator (<code>gdal_calc</code>) from Python to Kotlin and added cooperative coroutine cancellation to the existing tiling engine, so long jobs can be aborted.</span></li>
           </ul>
           <ul class="facts">
             <li><strong>Swift to Kotlin, same output</strong><span>I ported the capture-interval and flight-path algorithm from the iOS app, with exact output parity. It sets both from sensor specs, altitude and overlap.</span></li>
