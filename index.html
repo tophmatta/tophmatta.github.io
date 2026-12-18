@@ -45,10 +45,10 @@
         <a class="btn" href="https://www.linkedin.com/in/tophmatta/" rel="noopener">Say hi on LinkedIn &#8599;</a>
 
         <div class="stats" role="list">
-          <div class="stat" role="listitem"><b>~5 &rarr; ~1 min</b><span>to connect a technician's phone to a field device</span></div>
-          <div class="stat" role="listitem"><b>99.7%</b><span>crash-free sessions on a field technician app (I contributed to it)</span></div>
-          <div class="stat" role="listitem"><b>95%</b><span>of Emergency Translator's code shared between Android and iOS</span></div>
-          <div class="stat" role="listitem"><b>7+ yrs</b><span>building native mobile apps</span></div>
+          <div class="stat" role="listitem"><b>~5 <span class="then">&rarr; ~1 min</span></b><span>to connect a technician's phone to a field device</span></div>
+          <div class="stat" role="listitem"><b><span data-count>99.7</span>%</b><span>crash-free sessions on a field technician app (I contributed to it)</span></div>
+          <div class="stat" role="listitem"><b><span data-count>95</span>%</b><span>of Emergency Translator's code shared between Android and iOS</span></div>
+          <div class="stat" role="listitem"><b><span data-count>7</span>+ yrs</b><span>building native mobile apps</span></div>
         </div>
       </div>
     </section>
@@ -132,20 +132,20 @@
                 <desc id="d1d">Before: repeated throttled retries take about five minutes. After: a radio boot wait that is about half the time, then a scan and connect, about one minute in total.</desc>
                 <text class="d-t" x="0" y="16">Before: tap retry, retry, retry (throttled)</text>
                 <g class="d-fill-cool" opacity="0.9">
-                  <rect x="0" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
-                  <rect x="60" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
-                  <rect x="120" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
-                  <rect x="180" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
-                  <rect x="240" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
-                  <rect x="300" y="28" width="60" height="26" rx="4" fill="#7fa6c9" opacity=".35"/>
+                  <rect x="0" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:0.00s;--t:.83s"/>
+                  <rect x="60" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:0.83s;--t:.83s"/>
+                  <rect x="120" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:1.66s;--t:.83s"/>
+                  <rect x="180" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:2.49s;--t:.83s"/>
+                  <rect x="240" y="28" width="52" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:3.32s;--t:.83s"/>
+                  <rect x="300" y="28" width="60" height="26" rx="4" fill="#7fa6c9" opacity=".35" class="grow" style="--d:4.15s;--t:.83s"/>
                 </g>
-                <text class="d-s" x="0" y="72">~5 min</text>
+                <text class="d-s pop" style="--d:5s" x="0" y="72">~5 min</text>
                 <text class="d-t" x="0" y="112">After: one tap</text>
-                <rect x="0" y="124" width="36" height="26" rx="4" fill="#7fa6c9"/>
-                <rect x="36" y="124" width="36" height="26" rx="4" fill="#e2552a"/>
-                <text class="d-s" x="84" y="136">radio boot, about half</text>
-                <text class="d-s" x="84" y="152">then scan and connect</text>
-                <text class="d-s" x="0" y="172">~1 min</text>
+                <rect x="0" y="124" width="36" height="26" rx="4" fill="#7fa6c9" class="grow" style="--d:0s;--t:.5s"/>
+                <rect x="36" y="124" width="36" height="26" rx="4" fill="#e2552a" class="grow" style="--d:.5s;--t:.5s"/>
+                <text class="d-s pop" style="--d:0s" x="84" y="136">radio boot, about half</text>
+                <text class="d-s pop" style="--d:.5s" x="84" y="152">then scan and connect</text>
+                <text class="d-s pop" style="--d:1s" x="0" y="172">~1 min</text>
               </svg>
             </div>
           </article>
@@ -160,18 +160,28 @@
               <svg viewBox="0 0 360 330" role="img" aria-labelledby="d2t">
                 <title id="d2t">Crash triage flow: Crashlytics, ticket, agent, confidence gate, then a draft PR or a ticket comment</title>
                 <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4a525e"/></marker></defs>
-                <rect class="d-box" x="70" y="0" width="220" height="40" rx="8"/><text class="d-t" x="180" y="25" text-anchor="middle">Crashlytics crash</text>
-                <path class="d-line" d="M180 40 V62" marker-end="url(#ar)"/>
-                <rect class="d-box" x="70" y="64" width="220" height="40" rx="8"/><text class="d-t" x="180" y="89" text-anchor="middle">Jira ticket</text>
-                <path class="d-line" d="M180 104 V126" marker-end="url(#ar)"/>
-                <rect class="d-box d-cool" x="70" y="128" width="220" height="40" rx="8"/><text class="d-t" x="180" y="153" text-anchor="middle">Agent drafts a fix (Claude)</text>
-                <path class="d-line" d="M180 168 V190" marker-end="url(#ar)"/>
-                <rect class="d-box d-acc" x="70" y="192" width="220" height="40" rx="8"/><text class="d-t" x="180" y="217" text-anchor="middle">Confidence score</text>
-                <path class="d-line" d="M130 232 V262 M230 232 V262" marker-end="url(#ar)"/>
-                <text class="d-s" x="124" y="252" text-anchor="end">high</text>
-                <text class="d-s" x="236" y="252">low</text>
-                <rect class="d-box d-acc" x="0" y="264" width="170" height="56" rx="8"/><text class="d-t" x="85" y="288" text-anchor="middle">Draft PR</text><text class="d-s" x="85" y="306" text-anchor="middle">an engineer reviews it</text>
-                <rect class="d-box" x="190" y="264" width="170" height="56" rx="8"/><text class="d-t" x="275" y="288" text-anchor="middle">Ticket comment</text><text class="d-s" x="275" y="306" text-anchor="middle">no fix attempted</text>
+                <g class="step" style="--s:0">
+                  <rect class="d-box" x="70" y="0" width="220" height="40" rx="8"/><text class="d-t" x="180" y="25" text-anchor="middle">Crashlytics crash</text>
+                </g>
+                <g class="step" style="--s:1">
+                  <path class="d-line" d="M180 40 V62" marker-end="url(#ar)"/>
+                  <rect class="d-box" x="70" y="64" width="220" height="40" rx="8"/><text class="d-t" x="180" y="89" text-anchor="middle">Jira ticket</text>
+                </g>
+                <g class="step" style="--s:2">
+                  <path class="d-line" d="M180 104 V126" marker-end="url(#ar)"/>
+                  <rect class="d-box d-cool" x="70" y="128" width="220" height="40" rx="8"/><text class="d-t" x="180" y="153" text-anchor="middle">Agent drafts a fix (Claude)</text>
+                </g>
+                <g class="step" style="--s:3">
+                  <path class="d-line" d="M180 168 V190" marker-end="url(#ar)"/>
+                  <rect class="d-box d-acc" x="70" y="192" width="220" height="40" rx="8"/><text class="d-t" x="180" y="217" text-anchor="middle">Confidence score</text>
+                </g>
+                <g class="step" style="--s:4">
+                  <path class="d-line" d="M130 232 V262 M230 232 V262" marker-end="url(#ar)"/>
+                  <text class="d-s" x="124" y="252" text-anchor="end">high</text>
+                  <text class="d-s" x="236" y="252">low</text>
+                  <rect class="d-box d-acc" x="0" y="264" width="170" height="56" rx="8"/><text class="d-t" x="85" y="288" text-anchor="middle">Draft PR</text><text class="d-s" x="85" y="306" text-anchor="middle">an engineer reviews it</text>
+                  <rect class="d-box" x="190" y="264" width="170" height="56" rx="8"/><text class="d-t" x="275" y="288" text-anchor="middle">Ticket comment</text><text class="d-s" x="275" y="306" text-anchor="middle">no fix attempted</text>
+                </g>
               </svg>
             </div>
           </article>
@@ -184,13 +194,21 @@
             <div class="diagram">
               <svg viewBox="0 0 360 290" role="img" aria-labelledby="d3t">
                 <title id="d3t">Push-to-talk layers: Compose UI, ViewModel, Twilio wrapper on a handler thread, with a state machine</title>
-                <rect class="d-box" x="0" y="0" width="210" height="52" rx="8"/><text class="d-t" x="105" y="23" text-anchor="middle">Compose UI</text><text class="d-s" x="105" y="40" text-anchor="middle">hold-to-talk, visualizer</text>
-                <path class="d-line" d="M105 52 V82" marker-end="url(#ar)"/>
-                <rect class="d-box" x="0" y="84" width="210" height="52" rx="8"/><text class="d-t" x="105" y="107" text-anchor="middle">ViewModel</text><text class="d-s" x="105" y="124" text-anchor="middle">coroutines</text>
-                <path class="d-line" d="M105 136 V166" marker-end="url(#ar)"/>
-                <rect class="d-box d-cool" x="0" y="168" width="210" height="64" rx="8"/><text class="d-t" x="105" y="192" text-anchor="middle">Twilio SDK wrapper</text><text class="d-s" x="105" y="210" text-anchor="middle">dedicated handler thread</text><text class="d-s" x="105" y="224" text-anchor="middle">off the main thread</text>
-                <rect class="d-box d-acc d-dash" x="232" y="150" width="128" height="100" rx="8"/><text class="d-t" x="296" y="184" text-anchor="middle">State machine</text><text class="d-s" x="296" y="204" text-anchor="middle">owns connection</text><text class="d-s" x="296" y="220" text-anchor="middle">and talk lifecycle</text>
-                <path class="d-line d-dash" d="M232 200 H214"/>
+                <g class="step" style="--s:0">
+                  <rect class="d-box" x="0" y="0" width="210" height="52" rx="8"/><text class="d-t" x="105" y="23" text-anchor="middle">Compose UI</text><text class="d-s" x="105" y="40" text-anchor="middle">hold-to-talk, visualizer</text>
+                </g>
+                <g class="step" style="--s:1">
+                  <path class="d-line" d="M105 52 V82" marker-end="url(#ar)"/>
+                  <rect class="d-box" x="0" y="84" width="210" height="52" rx="8"/><text class="d-t" x="105" y="107" text-anchor="middle">ViewModel</text><text class="d-s" x="105" y="124" text-anchor="middle">coroutines</text>
+                </g>
+                <g class="step" style="--s:2">
+                  <path class="d-line" d="M105 136 V166" marker-end="url(#ar)"/>
+                  <rect class="d-box d-cool" x="0" y="168" width="210" height="64" rx="8"/><text class="d-t" x="105" y="192" text-anchor="middle">Twilio SDK wrapper</text><text class="d-s" x="105" y="210" text-anchor="middle">dedicated handler thread</text><text class="d-s" x="105" y="224" text-anchor="middle">off the main thread</text>
+                </g>
+                <g class="step" style="--s:3">
+                  <rect class="d-box d-acc d-dash" x="232" y="150" width="128" height="100" rx="8"/><text class="d-t" x="296" y="184" text-anchor="middle">State machine</text><text class="d-s" x="296" y="204" text-anchor="middle">owns connection</text><text class="d-s" x="296" y="220" text-anchor="middle">and talk lifecycle</text>
+                  <path class="d-line d-dash" d="M232 200 H214"/>
+                </g>
               </svg>
             </div>
           </article>
@@ -203,13 +221,21 @@
             <div class="diagram">
               <svg viewBox="0 0 360 300" role="img" aria-labelledby="d4t">
                 <title id="d4t">Firmware pipeline: download, verify, connect, upload</title>
-                <rect class="d-box d-cool" x="0" y="0" width="360" height="56" rx="8"/><text class="d-t" x="16" y="24">1  Download</text><text class="d-s" x="16" y="43">WorkManager, range requests, Room status</text>
-                <path class="d-line" d="M180 56 V76" marker-end="url(#ar)"/>
-                <rect class="d-box" x="0" y="78" width="360" height="56" rx="8"/><text class="d-t" x="16" y="102">2  Verify</text><text class="d-s" x="16" y="121">checksum, so a bad file never goes to a device</text>
-                <path class="d-line" d="M180 134 V154" marker-end="url(#ar)"/>
-                <rect class="d-box" x="0" y="156" width="360" height="56" rx="8"/><text class="d-t" x="16" y="180">3  Connect</text><text class="d-s" x="16" y="199">join the device's own Wi-Fi</text>
-                <path class="d-line" d="M180 212 V232" marker-end="url(#ar)"/>
-                <rect class="d-box d-acc" x="0" y="234" width="360" height="56" rx="8"/><text class="d-t" x="16" y="258">4  Upload</text><text class="d-s" x="16" y="277">send the firmware to the device</text>
+                <g class="step" style="--s:0">
+                  <rect class="d-box d-cool" x="0" y="0" width="360" height="56" rx="8"/><text class="d-t" x="16" y="24">1  Download</text><text class="d-s" x="16" y="43">WorkManager, range requests, Room status</text>
+                </g>
+                <g class="step" style="--s:1">
+                  <path class="d-line" d="M180 56 V76" marker-end="url(#ar)"/>
+                  <rect class="d-box" x="0" y="78" width="360" height="56" rx="8"/><text class="d-t" x="16" y="102">2  Verify</text><text class="d-s" x="16" y="121">checksum, so a bad file never goes to a device</text>
+                </g>
+                <g class="step" style="--s:2">
+                  <path class="d-line" d="M180 134 V154" marker-end="url(#ar)"/>
+                  <rect class="d-box" x="0" y="156" width="360" height="56" rx="8"/><text class="d-t" x="16" y="180">3  Connect</text><text class="d-s" x="16" y="199">join the device's own Wi-Fi</text>
+                </g>
+                <g class="step" style="--s:3">
+                  <path class="d-line" d="M180 212 V232" marker-end="url(#ar)"/>
+                  <rect class="d-box d-acc" x="0" y="234" width="360" height="56" rx="8"/><text class="d-t" x="16" y="258">4  Upload</text><text class="d-s" x="16" y="277">send the firmware to the device</text>
+                </g>
               </svg>
             </div>
           </article>
@@ -240,10 +266,11 @@
         <p class="lede">Native Android features for eBee Vision, a portable drone with thermal imaging and 32X optical zoom, built to operate where GPS is denied. The planning app is offline-first, because the field has no connection to lean on.</p>
 
         <div class="walk">
-          <div class="media">
+          <div class="media player">
             <video controls preload="none" playsinline poster="assets/ebee/walkthrough-poster.jpg" aria-label="Three-minute narrated walkthrough of the drone flight planner" width="1280" height="864">
               <source src="assets/ebee/walkthrough.mp4" type="video/mp4">
             </video>
+            <button class="play-cta" type="button" hidden><span class="play-icon" aria-hidden="true"></span><span class="play-label">Watch the walkthrough &middot; 3 min</span></button>
           </div>
         </div>
 
